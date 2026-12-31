@@ -268,11 +268,12 @@ ShopSphere currently supports **Cash on Delivery (COD)**. Online payment gateway
 - Enhanced order tracking.
 - Additional customer and admin features.
 
-## 👩‍💻 Developer
+## 👩‍💻 Developed By
 
-Developed as a full-stack web development project to practice frontend development, backend API development, database integration, authentication, and application functionality.
+**Bhavna Shriwas**
 
-**GitHub:** [Bhavna851](https://github.com/Bhavna851)
+B.Tech in Computer Science & Engineering (Data Science)
 
-**Repository:** [ShopSphere](https://github.com/Bhavna851/ShopSphere)
+## 📄 License
 
+This project is developed for educational purposes.

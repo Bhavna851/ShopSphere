@@ -1,0 +1,209 @@
+.admin-dashboard-page {
+  min-height: 100vh;
+  padding: 40px 20px 70px;
+  background-color: #eff6ff;
+}
+
+.admin-dashboard-header,
+.admin-dashboard-summary,
+.admin-dashboard-status-section,
+.admin-dashboard-state,
+.admin-dashboard-zero-state {
+  width: 100%;
+  max-width: 1120px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.admin-dashboard-header {
+  margin-bottom: 28px;
+}
+
+.admin-dashboard-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: flex-end;
+}
+
+.admin-dashboard-heading h1 {
+  margin-bottom: 8px;
+  color: #1e293b;
+  font-size: 34px;
+}
+
+.admin-dashboard-heading p {
+  color: #64748b;
+  line-height: 1.5;
+}
+
+.admin-dashboard-orders-link {
+  flex-shrink: 0;
+  padding: 12px 18px;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.admin-dashboard-orders-link:hover {
+  background-color: #1d4ed8;
+}
+
+.admin-dashboard-state,
+.admin-dashboard-zero-state {
+  padding: 36px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  color: #64748b;
+  text-align: center;
+}
+
+.admin-dashboard-state p {
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+.admin-dashboard-error {
+  background-color: #fef2f2;
+  border-color: #fecaca;
+  color: #b91c1c;
+}
+
+.admin-dashboard-error button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-dashboard-error button:hover {
+  background-color: #1d4ed8;
+}
+
+.admin-dashboard-zero-state {
+  margin-bottom: 24px;
+  padding: 16px 20px;
+  background-color: #eff6ff;
+  border-color: #bfdbfe;
+  color: #1d4ed8;
+  font-weight: 600;
+}
+
+.admin-dashboard-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.admin-dashboard-card,
+.admin-dashboard-status-section {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.admin-dashboard-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 28px;
+}
+
+.admin-dashboard-card span {
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.admin-dashboard-card strong {
+  color: #2563eb;
+  font-size: 32px;
+}
+
+.admin-dashboard-status-section {
+  margin-top: 24px;
+  padding: 36px;
+}
+
+.admin-dashboard-status-section h2 {
+  margin-bottom: 24px;
+  color: #1e293b;
+  font-size: 24px;
+}
+
+.admin-dashboard-status-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.admin-dashboard-status-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.admin-dashboard-status-card span {
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.admin-dashboard-status-card strong {
+  color: #1d4ed8;
+  font-size: 24px;
+}
+
+@media (max-width: 768px) {
+  .admin-dashboard-page {
+    padding: 28px 16px 50px;
+  }
+
+  .admin-dashboard-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .admin-dashboard-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-dashboard-status-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-dashboard-heading h1 {
+    font-size: 28px;
+  }
+
+  .admin-dashboard-state,
+  .admin-dashboard-zero-state,
+  .admin-dashboard-status-section {
+    padding: 28px 20px;
+  }
+
+  .admin-dashboard-status-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-dashboard-orders-link {
+    width: 100%;
+    text-align: center;
+  }
+}

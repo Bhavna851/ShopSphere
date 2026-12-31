@@ -1,0 +1,124 @@
+.page-navigation {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto 24px;
+}
+
+.page-navigation-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.page-navigation-logo {
+  color: #2563eb;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+
+.page-navigation-logo:hover {
+  color: #1d4ed8;
+}
+
+.page-navigation-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #334155;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    border-color 0.2s ease,
+    color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.page-navigation-back:hover {
+  border-color: #93c5fd;
+  background-color: #eff6ff;
+  color: #1d4ed8;
+}
+
+.page-navigation-back:focus-visible,
+.page-navigation-logo:focus-visible,
+.page-navigation-breadcrumbs a:focus-visible {
+  border-radius: 4px;
+  outline: 2px solid #2563eb;
+  outline-offset: 3px;
+}
+
+.page-navigation-breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.page-navigation-breadcrumbs li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.page-navigation-breadcrumbs li:not(:last-child)::after {
+  content: "/";
+  color: #94a3b8;
+}
+
+.page-navigation-breadcrumbs a {
+  color: #2563eb;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.page-navigation-breadcrumbs a:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+.page-navigation-breadcrumbs [aria-current="page"] {
+  color: #334155;
+  font-weight: 700;
+}
+
+@media (max-width: 480px) {
+  .page-navigation {
+    margin-bottom: 20px;
+  }
+
+  .page-navigation-top {
+    margin-bottom: 14px;
+  }
+
+  .page-navigation-logo {
+    font-size: 21px;
+  }
+
+  .page-navigation-back {
+    padding: 8px 10px;
+  }
+
+  .page-navigation-breadcrumbs {
+    gap: 6px;
+    font-size: 12px;
+  }
+
+  .page-navigation-breadcrumbs li {
+    gap: 6px;
+  }
+}

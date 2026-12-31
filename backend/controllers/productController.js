@@ -23,6 +23,38 @@ export const getProducts = async (req, res) => {
   }
 };
 
+export const getProductById = async (req, res) => {
+  const productId = Number(req.params.id);
+
+  if (!Number.isSafeInteger(productId) || productId <= 0) {
+    return res.status(400).json({ message: "Invalid product id" });
+  }
+
+  try {
+    const product = await Product.findOne({ id: productId })
+      .select({
+        id: 1,
+        name: 1,
+        price: 1,
+        rating: 1,
+        category: 1,
+        description: 1,
+        image: 1,
+        _id: 0,
+      })
+      .lean();
+
+    if (!product) {
+      return res.status(404).json({ message: "Product not found" });
+    }
+
+    return res.status(200).json(product);
+  } catch {
+    console.error("Failed to fetch product from MongoDB.");
+    return res.status(500).json({ message: "Failed to fetch product" });
+  }
+};
+
 export const createProduct = async (req, res) => {
   const requiredFields = [
     "id",
